@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alke Wallet - Menú</title>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="container container-narrow">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <div>
+        <h3 class="brand m-0">Alke <span>Wallet</span></h3>
+        <div class="small-muted">Panel principal</div>
+      </div>
+      <button id="btnLogout" class="btn btn-outline-light btn-sm">Salir</button>
+    </div>
+
+    <div class="card p-4 mb-3">
+      <div class="d-flex justify-content-between align-items-center">
+        <div>
+          <div class="small-muted">Saldo disponible</div>
+          <h2 id="saldo" class="m-0"></h2>
+        </div>
+        <span class="badge badge-type p-2">Cuenta ARS</span>
+      </div>
+      <hr class="hr-soft">
+      <div id="mensaje"></div>
+    </div>
+
+    <div class="card p-3">
+      <a href="deposit.html" id="btnDepositar" class="btn btn-soft btn-block">Depositar / Retirar</a>
+      <a href="sendmoney.html" id="btnEnviar" class="btn btn-soft btn-block">Enviar Dinero</a>
+      <a href="transactions.html" id="btnMovimientos" class="btn btn-soft btn-block">Últimos Movimientos</a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alke Wallet - Movimientos</title>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="container container-narrow">
+    <div class="mb-3">
+      <a href="menu.html" class="btn btn-outline-light btn-sm">← Volver</a>
+    </div>
+
+    <div class="card p-4">
+      <h4>Últimos Movimientos</h4>
+      <div class="small-muted mb-3">Historial completo de transacciones</div>
+
+      <div class="form-group">
+        <label>Filtrar por tipo</label>
+        <select id="filtroTipo" class="form-control">
+          <option value="todos">Todos</option>
+          <option value="deposito">Depósito</option>
+          <option value="retiro">Retiro</option>
+          <option value="envio">Envío</option>
+          <option value="recibida">Transferencia recibida</option>
+          <option value="compra">Compra</option>
+        </select>
+      </div>
+
+      <div id="detalle" class="mb-2"></div>
+      <ul id="movimientosList" class="list-group mb-3"></ul>
+
+      <button id="btnLimpiar" class="btn btn-outline-danger btn-sm">Limpiar historial</button>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/transactions.js"></script>
+</body>
+</html>
